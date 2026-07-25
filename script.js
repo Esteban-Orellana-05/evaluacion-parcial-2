@@ -23,3 +23,18 @@ console.log("");
 console.log("Precio original:", precioProducto1);
 console.log("Dinero ahorrado (15%):", descuento);
 console.log("Precio final con descuento:", precioFinal);
+
+console.log("");
+function clasificarEdad(edad) {
+    if (edad < 18) {
+        console.log("Edad " + edad + ": Menor de edad");
+    } else if (edad <= 65) {
+        console.log("Edad " + edad + ": Adulto");
+    } else {
+        console.log("Edad " + edad + ": Adulto mayor");
+    }
+}
+
+clasificarEdad(15);
+clasificarEdad(30);
+clasificarEdad(70);
