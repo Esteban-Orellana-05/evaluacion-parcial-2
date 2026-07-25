@@ -25,7 +25,6 @@ console.log("Dinero ahorrado (15%):", descuento);
 console.log("Precio final con descuento:", precioFinal);
 
 console.log("");
-
 function clasificarEdad(edad) {
     if (edad < 18) {
         console.log("Edad " + edad + ": Menor de edad");
@@ -48,7 +47,6 @@ let sumaImpares = 0;
 let sumaTotal = 0;
 
 console.log("");
-
 for (let i = 1; i <= 20; i++) {
     if (i % 2 === 0) {
         pares.push(i);
@@ -64,10 +62,20 @@ console.log("Números pares:", pares.join(", "));
 console.log("Suma de pares:", sumaPares);
 
 console.log("");
-
 console.log("Números impares:", impares.join(", "));
 console.log("Suma de impares:", sumaImpares);
 
 console.log("");
-
 console.log("Suma total del 1 al 20:", sumaTotal);
+
+console.log("");
+function mayorDeDosNumeros(a, b) {
+    if (a > b) {
+        return a;
+    } else {
+        return b;
+    }
+}
+
+console.log("El mayor entre 8 y 15 es:", mayorDeDosNumeros(8, 15));
+console.log("El mayor entre 42 y 20 es:", mayorDeDosNumeros(42, 20));
